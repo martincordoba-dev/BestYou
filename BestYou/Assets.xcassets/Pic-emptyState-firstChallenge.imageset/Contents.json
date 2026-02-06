@@ -1,0 +1,22 @@
+{
+  "images" : [
+    {
+      "filename" : "Pic-emptyState-firstChallenge-Day.png",
+      "idiom" : "universal"
+    },
+    {
+      "appearances" : [
+        {
+          "appearance" : "luminosity",
+          "value" : "dark"
+        }
+      ],
+      "filename" : "Pic-emptyState-firstChallenge-Night.png",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}
